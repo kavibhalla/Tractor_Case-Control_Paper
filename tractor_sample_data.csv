@@ -1,0 +1,486 @@
+Group,State,Crash_ID,Vehicle_Type,Latitude,Longitude,Division,Road_Type,Date_Of_Crash,Time_Of_Crash,Landuse,Note,fclass,Tractor,Case,land_div,Date_Of_Crash_parsed
+Case,DL,1194,Car,28.529896,77.103999,Yes,Unknown,31-05-2019,14400,Unknown,Victim: Azad / Male / 18/ Dead,motorway,0,1,Unknown_Yes,2019-05-31
+Control,DL,1194,Car,28.529896,77.103999,Yes,Unknown,31-05-2019,14400,Unknown,NA,motorway,0,0,Unknown_Yes,2019-05-31
+Case,DL,3122,Mini-Truck,28.624202,77.274291,Yes,Unknown,2022-05-02,36000,Unknown,"MLR no-12:Unknown/Male/unknown/Dead
+
+
+
+P.S.-----Yamu Bank Depot
+
+
+
+The Vehicle overturned due to unknown reasons and the driver got injured . He was taken to hospital in pvt. Vehicle",residential,0,1,Unknown_Yes,2022-05-02
+Control,DL,3122,Mini-Truck,28.624202,77.274291,Yes,Unknown,2022-05-02,36000,Unknown,NA,residential,0,0,Unknown_Yes,2022-05-02
+Case,DL,4009,Mini-Truck,28.575388,77.145925,Yes,Unknown,2022-11-01,57600,Unknown,"Victim 1:- Sunil Singh/Male/Killed
+
+
+
+A tempo got overturned and the victim was taken to the hospital where he died later.",primary,0,1,Unknown_Yes,2022-11-01
+Control,DL,4009,Car,28.575388,77.145925,Yes,Unknown,2022-11-01,57600,Unknown,NA,primary,0,0,Unknown_Yes,2022-11-01
+Case,HR,368,Bus,30.279888,76.718408,Yes,Unknown,2019-11-10,68400,Unknown,"Bus overturned due to high speed and careless driving, resulting 34 passenger of Bus injured and one female passenger died during treatment.",trunk,0,1,Unknown_Yes,2019-11-10
+Control,HR,368,Car,30.279888,76.718408,Yes,Unknown,2019-11-10,68400,Unknown,NA,trunk,0,0,Unknown_Yes,2019-11-10
+Case,HR,468,Bus,30.397205,76.817014,No,Unknown,2018-02-16,29700,Unknown,"School bus changing lane in high speed, resulting overturned and the conductor of Bus and on passenger have died before reaching hospital and 12 children injured.",trunk,0,1,Unknown_No,2018-02-16
+Control,HR,468,Truck,30.397205,76.817014,No,Unknown,2018-02-16,29700,Unknown,NA,trunk,0,0,Unknown_No,2018-02-16
+Case,HR,609,Farm Tractor,30.338332,76.984062,Yes,Unknown,2018-03-13,70200,Unknown,"Tractor - trolley loaded by sugar cane, overturned, due to over speeding resulting one pasenger of Trolley has died before reaching hospital, two people injured.",trunk,1,1,Unknown_Yes,2018-03-13
+Control,HR,609,Truck,30.338332,76.984062,Yes,Unknown,2018-03-13,70200,Unknown,NA,trunk,0,0,Unknown_Yes,2018-03-13
+Case,HR,1407,Mini-Truck,28.584791,76.374865,No,Unknown,2018-05-30,NA,Unknown,"Tempo overturned due to over speeding, resulting one passenger of Tempo died before reaching hospital, one girl passenger minor injury.",tertiary,0,1,Unknown_No,2018-05-30
+Control,HR,1407,Car,28.584791,76.374865,No,Unknown,2018-05-30,NA,Unknown,NA,tertiary,0,0,Unknown_No,2018-05-30
+Case,HR,3030,Truck,29.719393,76.982311,Yes,Unknown,2017-04-08,0,Unknown,"Truck driver with cleanner overturn due over speeding and reckless driving, resulting truck cleaner fell down under the truck body and died before reaching hospital. Truck driver left the vehicle and run away.",primary_link,0,1,Unknown_Yes,2017-04-08
+Control,HR,3030,Truck,29.719393,76.982311,Yes,Unknown,2017-04-08,0,Unknown,NA,primary_link,0,0,Unknown_Yes,2017-04-08
+Case,HR,3671,Car,29.983213,76.942277,No,Unknown,2017-03-12,76500,Unknown,"Car overturn, due to over speeding, Resulting one passenger had died before reaching the hospital and other two passengers injured and hospitalised. And no information was given about the injury of the driver of the Car.",primary,0,1,Unknown_No,2017-03-12
+Control,HR,3671,Bus,29.983213,76.942277,No,Unknown,2017-03-12,76500,Unknown,NA,primary,0,0,Unknown_No,2017-03-12
+Case,HR,4479,Mini-Truck,27.970161,76.135268,Yes,Unknown,2017-06-30,0,Unknown,"Pickup driver with five passangers overturn due to over speeding, resulting one passanger died before reaching hospital and all other injured.",trunk,0,1,Unknown_Yes,2017-06-30
+Control,HR,4479,Car,27.970161,76.135268,Yes,Unknown,2017-06-30,0,Unknown,NA,trunk,0,0,Unknown_Yes,2017-06-30
+Case,HR,4500,Mini-Truck,27.846142,76.140611,Yes,Unknown,2017-12-28,0,Unknown,"Pick up driver with cleaner overturn due to over speeding and reckless driving, resulting cleaner died before reaching hospital.",tertiary,0,1,Unknown_Yes,2017-12-28
+Control,HR,4500,Mini-Bus,27.846142,76.140611,Yes,Unknown,2017-12-28,0,Unknown,NA,tertiary,0,0,Unknown_Yes,2017-12-28
+Case,HR,4544,Mini-Truck,27.92123,76.123357,Yes,Unknown,2019-03-18,55800,Unknown,"Pick up driver with three passangers overturn due to over speeding, and reckless driving, resulting one passanger of pick up died in hospital during treatment and all other injured.",trunk,0,1,Unknown_Yes,2019-03-18
+Control,HR,4544,Mini-Truck,27.92123,76.123357,Yes,Unknown,2019-03-18,55800,Unknown,NA,trunk,0,0,Unknown_Yes,2019-03-18
+Case,HR,4589,Mini-Truck,28.322936,76.269677,No,Unknown,2017-07-18,29700,Unknown,"Pick up driver with three passangers overturn due to over speeding, and reckless driving, resulting two passangers died before reaching hospital and one injured and hospitalised. Driver not injured.",primary,0,1,Unknown_No,2017-07-18
+Control,HR,4589,Truck,28.322936,76.269677,No,Unknown,2017-07-18,29700,Unknown,NA,primary,0,0,Unknown_No,2017-07-18
+Case,HR,4894,Truck,28.130459,76.974859,No,Unknown,2017-04-22,75600,Unknown,Container truck driver was driving in over speeding & rackless manner in hill area. After that truck collided with the maountain & overturned. Resulting 1 helper had died before reaching the hospital. Truck driver & 1 passenger had minor injured.,secondary,0,1,Unknown_No,2017-04-22
+Control,HR,4894,Truck,28.130459,76.974859,No,Unknown,2017-04-22,75600,Unknown,NA,secondary,0,0,Unknown_No,2017-04-22
+Case,HR,5127,Truck,28.066638,77.057966,No,Unknown,2018-08-09,1800,Unknown,Truck driver was driving in over speeding & negligence. Truck overturned in the road side field. Resulting 1 truck passenger had died on the spot. Truck driver & 1 passenger had no injury.,secondary,0,1,Unknown_No,2018-08-09
+Control,HR,5127,Car,28.066638,77.057966,No,Unknown,2018-08-09,1800,Unknown,NA,secondary,0,0,Unknown_No,2018-08-09
+Case,HR,5233,Farm Tractor,27.751669,76.9456,No,Unknown,2019-12-24,61200,Unknown,"Swaraj tractor trolley driver was driving in over speeding & rackless driving. trolley became disbalance & overturned. Resulting 1 trolley passenger had died before reaching the hospital. 1 trolley passenger had injured & hospitalised. Tractor driver & 1 passenger had no injury.
+
+NH248A",trunk,1,1,Unknown_No,2019-12-24
+Control,HR,5233,Car,27.751669,76.9456,No,Unknown,2019-12-24,61200,Unknown,NA,trunk,0,0,Unknown_No,2019-12-24
+Case,HR,6284,Truck,30.756561,76.904877,Yes,Unknown,2019-04-27,21600,Unknown,"Canter driver with five passangers collided in road divider and overturn, due to over speeding, resulting one passanger died before reaching hospital and all other injured and hospitalised.",trunk,0,1,Unknown_Yes,2019-04-27
+Control,HR,6284,Mini-Bus,30.756561,76.904877,Yes,Unknown,2019-04-27,21600,Unknown,NA,trunk,0,0,Unknown_Yes,2019-04-27
+Case,HR,8251,Car,28.192652,76.549473,Yes,Unknown,2017-09-05,59400,Unknown,"Car overturned due to reckless driving, resulting one female passenger died during treatment, 6 people injured.",trunk,0,1,Unknown_Yes,2017-09-05
+Control,HR,8251,Car,28.192652,76.549473,Yes,Unknown,2017-09-05,59400,Unknown,NA,trunk,0,0,Unknown_Yes,2017-09-05
+Case,HR,9194,Mini-Truck,29.768994,74.89041,Yes,Unknown,2017-07-09,18000,Unknown,"Bolero pick up driver with passangers collided with road divider and overturn, resulting one passanger of pick up died before reaching hospital and one injured and hospitalised.",trunk,0,1,Unknown_Yes,2017-07-09
+Control,HR,9194,Car,29.768994,74.89041,Yes,Unknown,2017-07-09,18000,Unknown,NA,trunk,0,0,Unknown_Yes,2017-07-09
+Case,HR,9628,Car,28.978095,77.106978,No,Unknown,2017-03-27,1800,Unknown,"When the driver was driving his car while overspeeding due to the car overturn , the pillion rider was injured and on the way to the hospital, he died. The driver and other riders had minor injuries.",tertiary,0,1,Unknown_No,2017-03-27
+Control,HR,9628,Car,28.978095,77.106978,No,Unknown,2017-03-27,1800,Unknown,NA,tertiary,0,0,Unknown_No,2017-03-27
+Case,HR,10176,Farm Tractor,29.135854,76.662161,No,Unknown,2016-10-23,3600,Unknown,Mahindra tractor was doing the work of pouring soil on the broken cal culvert. Then tractor driver buried under the soil. Tractor driver had died before reaching the hospital.,tertiary,1,1,Unknown_No,2016-10-23
+Control,HR,10176,Car,29.135854,76.662161,No,Unknown,2016-10-23,3600,Unknown,NA,tertiary,0,0,Unknown_No,2016-10-23
+Case,HR,10381,Car,28.9169,77.111692,Yes,Unknown,2019-04-01,64800,Unknown,"Santro car overturned. Car driver was in drunk condition. Resultin car driver had injured & hospitalised. Car passenger had died in the hospital during the treatment.
+
+Car no belong to the honda city
+
+DL4CAB1734",motorway,0,1,Unknown_Yes,2019-04-01
+Control,HR,10381,Truck,28.9169,77.111692,Yes,Unknown,2019-04-01,64800,Unknown,NA,motorway,0,0,Unknown_Yes,2019-04-01
+Case,HR,10642,Truck,30.131859,77.21684,Yes,Unknown,2018-01-18,9000,Unknown,"Truck overturned due to high speed, resulting cleaner of Truck has died at the spot, driver -no injury.",trunk,0,1,Unknown_Yes,2018-01-18
+Control,HR,10642,Car,30.131859,77.21684,Yes,Unknown,2018-01-18,9000,Unknown,NA,trunk,0,0,Unknown_Yes,2018-01-18
+Case,HR,10730,Farm Tractor,30.22194,77.295693,No,Unknown,2017-07-08,69840,Unknown,"Tractor trolley overturned, due to reckless driving, resulting one passenger has died before reaching hospital, one passenger injured.",trunk,1,1,Unknown_No,2017-07-08
+Control,HR,10730,Car,30.22194,77.295693,No,Unknown,2017-07-08,69840,Unknown,NA,trunk,0,0,Unknown_No,2017-07-08
+Case,HR,10801,Farm Tractor,30.165167,77.335648,No,Unknown,2017-10-15,70200,Unknown,"Tractor trolley overturened due to drunken driving and over speeding, resulting two female passenger had died before reachign hospital.",unclassified,1,1,Unknown_No,2017-10-15
+Control,HR,10801,Car,30.165167,77.335648,No,Unknown,2017-10-15,70200,Unknown,NA,unclassified,0,0,Unknown_No,2017-10-15
+Case,HR,11262,Farm Tractor,28.71083,76.293493,No,Unknown,2018-10-25,0,Unknown,"Passanger labor of tractor trolly died on the spot due to tractor trolly overturn, but parents of labor passanger not satisfied he said this is wrong.",secondary,1,1,Unknown_No,2018-10-25
+Control,HR,11262,Car,28.71083,76.293493,No,Unknown,2018-10-25,0,Unknown,NA,secondary,0,0,Unknown_No,2018-10-25
+Case,HR,14440,Car,29.159057,75.960009,No,Unknown,2018-03-25,70500,Unknown,"Cruser car overturned on turning, due to high speed and collided with Tree, resulting one passenger had died before reaching hospital, driver and four passenger injured, one person-no injury.",tertiary,0,1,Unknown_No,2018-03-25
+Control,HR,14440,Car,29.159057,75.960009,No,Unknown,2018-03-25,70500,Unknown,NA,tertiary,0,0,Unknown_No,2018-03-25
+Case,HR,15655,Farm Tractor,28.260841,77.351795,No,Unknown,2021-05-30,48600,Unknown,"Tractor trolly driver with five passangers loaded with bricks overturn in khai due to reckless driving and over speeding, resulting one passanger died before reaching hospital and all other injured and hospitalised.",tertiary,1,1,Unknown_No,2021-05-30
+Control,HR,15655,Car,28.260841,77.351795,No,Unknown,2021-05-30,48600,Unknown,NA,tertiary,0,0,Unknown_No,2021-05-30
+Case,HR,17839,Farm Tractor,29.36452,76.97694,No,Unknown,2022-05-09,54000,Unknown,"Tractor trolly driver with four labor passangers oveturn due to over speeding and reckless driving, resulting one passanger died in hospital during treatment and all three injured and hospitalised.",motorway,1,1,Unknown_No,2022-05-09
+Control,HR,17839,Car,29.36452,76.97694,No,Unknown,2022-05-09,54000,Unknown,NA,motorway,0,0,Unknown_No,2022-05-09
+Case,HR,18204,Car,30.018058,77.156843,Yes,Unknown,2021-10-25,45000,Unknown,"Car driver with three passangers overturn due to over speeding and reckless driving, resuulting car overturn, resulting one passanger died before reaching hospital and all other injured and hospitalised.",tertiary,0,1,Unknown_Yes,2021-10-25
+Control,HR,18204,Truck,30.018058,77.156843,Yes,Unknown,2021-10-25,45000,Unknown,NA,tertiary,0,0,Unknown_Yes,2021-10-25
+Case,HR,20857,Farm Tractor,27.760547,77.020336,No,Unknown,2022-02-02,46800,Unknown,"Tractor overturned due to overspeeding, resulting one female passenger of Tractor had died before reaching hospital, one injured.",primary,1,1,Unknown_No,2022-02-02
+Control,HR,20857,Truck,27.760547,77.020336,No,Unknown,2022-02-02,46800,Unknown,NA,primary,0,0,Unknown_No,2022-02-02
+Case,HR,20997,Mini-Truck,28.222255,76.999722,No,Unknown,2022-12-28,79200,Unknown,"Mini truck overturned due to reckless driving, resulting one passenger had died before reaching to referred hospital, one passenger minor injured.",trunk,0,1,Unknown_No,2022-12-28
+Control,HR,20997,Mini-Truck,28.222255,76.999722,No,Unknown,2022-12-28,79200,Unknown,NA,trunk,0,0,Unknown_No,2022-12-28
+Case,HR,21482,Car,28.281166,76.424586,No,Unknown,2022-06-12,25200,Unknown,"Car overturned, due to high speed and sudden come a cow on the road, resulting one female passenger has died before reaching hospital three passenger injured.",primary,0,1,Unknown_No,2022-06-12
+Control,HR,21482,Car,28.281166,76.424586,No,Unknown,2022-06-12,25200,Unknown,NA,primary,0,0,Unknown_No,2022-06-12
+Case,MH,135,Car,20.57786,80.21818,No,Others,14/01/2019,1800,Rural,Victim was driving car with one passenger and due to high speed and irresponsible manner of driving he lost his balance and car roll over and the passenger got injured and dead on spot.,tertiary,0,1,Rural_No,2019-01-14
+Control,MH,135,Truck,20.57786,80.21818,No,Others,14/01/2019,1800,Rural,NA,tertiary,0,0,Rural_No,2019-01-14
+Case,MH,217,Car,18.61345,76.97099,No,Others,12/02/2019,45000,Rural,"Victim was travelling in car with 2 other people.
+The car driver lost his control on his car and the car gets roll over and victim and his friend got injured but the car driver was not injured.
+They both were taken to hospital, doctor checked and declared as dead of victim and the other was recommended to go to other hospital for further tretatment.",tertiary,0,1,Rural_No,2019-02-12
+Control,MH,217,Mini-Truck,18.61345,76.97099,No,Others,12/02/2019,45000,Rural,NA,tertiary,0,0,Rural_No,2019-02-12
+Case,MH,258,Car,19.51062,77.6086,Yes,National Highway,04/01/2019,16200,Rural,"All friend's were travelling in car and the car driver lost his control on car and roll over.
+They were 5 people in total,out of which 1 dead on spot, other 4 were injured and taken to hospital,there 2 of them were getting treated and other 2 were taken to other hospital ,there 1 of them fatal during treatment.",trunk,0,1,Rural_Yes,2019-01-04
+Control,MH,258,Mini-Truck,19.51062,77.6086,Yes,National Highway,04/01/2019,16200,Rural,NA,trunk,0,0,Rural_Yes,2019-01-04
+Case,MH,368,Truck,19.2286,74.03544,No,State Highway,15/01/2019,21600,Rural,"Victim was driving his truck with one more person sitting cabin and got hit to tree at road side, the truck roll overs due to high speed, they both got njured and were taken to hospital, there doctor checked and declared as dead of victim. 
+The truck driver was injured and getting treated.",trunk,0,1,Rural_No,2019-01-15
+Control,MH,368,Car,19.2286,74.03544,No,State Highway,15/01/2019,21600,Rural,NA,trunk,0,0,Rural_No,2019-01-15
+Case,MH,420,Car,18.17385,74.95118,Yes,National Highway,17/01/2019,72000,Urban,"Victim was driving his car and rolls over the road and goes in pathole, he and one more person got injured and the car driver dead on spot and ther other was taken to hospital and he was getting treated.",trunk,0,1,Urban_Yes,2019-01-17
+Control,MH,420,Mini-Truck,18.17385,74.95118,Yes,National Highway,17/01/2019,72000,Urban,NA,trunk,0,0,Urban_Yes,2019-01-17
+Case,MH,432,Truck,16.93189,73.516418,Yes,Others,01/02/2019,40500,Rural,"Victim was sitting next to truck driver and due to his high speed and lost of control, the truck roll over and fell down in valley, they both got injured and victim dead on spot.",trunk,0,1,Rural_Yes,2019-02-01
+Control,MH,432,Car,16.93189,73.516418,Yes,Others,01/02/2019,40500,Rural,NA,trunk,0,0,Rural_Yes,2019-02-01
+Case,MH,466,Farm Tractor,17.69748,74.52782,No,Others,06/02/2019,48600,Rural,"Victim was sitting near the driver on tractor and while taking turn the driver was in high speed and lost his control on vehicle, the tractor roll over and the victim come under the tractor and dead on spot.
+The tractor driver was had sme minor injuries.",primary,1,1,Rural_No,2019-02-06
+Control,MH,466,Car,17.69748,74.52782,No,Others,06/02/2019,48600,Rural,NA,primary,0,0,Rural_No,2019-02-06
+Case,MH,646,Farm Tractor,20.56497,77.121532,No,State Highway,20/03/2019,41400,Rural,"Victim was driving his tractor, suddenly 5-6 pig comes in between while following them ,the tractor rolls over and the driver comes under the tractor and dead on spot.",primary,1,1,Rural_No,2019-03-20
+Control,MH,646,Farm Tractor,20.56497,77.121532,No,State Highway,20/03/2019,41400,Rural,NA,primary,1,0,Rural_No,2019-03-20
+Case,MH,736,Car,18.763917,75.34121,No,Others,19/04/2019,9000,Rural,"Victim was sitting in car with driver, due to driver's hgh speed, the car rolls over on road, they both got injured and were taken to hospital, there dcotor  checked and declared as dead of victim.",trunk,0,1,Rural_No,2019-04-19
+Control,MH,736,Car,18.763917,75.34121,No,Others,19/04/2019,9000,Rural,NA,trunk,0,0,Rural_No,2019-04-19
+Case,MH,743,Truck,19.00251,75.76666,No,Others,07/04/2019,12600,Rural,"Victim was sitting in cabin of truck with  more 2 people, the driver was driving in high speed and the truck rolls over on road, the all 3 people sitting in cabin got injured and were taken to hospital, there doctor checked the victim and declared as dead.
+The truck drivr was not injured.",tertiary,0,1,Rural_No,2019-04-07
+Control,MH,743,Bus,19.00251,75.76666,No,Others,07/04/2019,12600,Rural,NA,tertiary,0,0,Rural_No,2019-04-07
+Case,MH,824,Truck,19.914677,79.919849,No,State Highway,18/04/2019,0,Rural,"The truck driver was travelling with 20 people, due to his high speed, the truck rolls over and they all got injured, 2 people were dead on spot.
+The truuck driver ran away and was not injured.",primary,0,1,Rural_No,2019-04-18
+Control,MH,824,Car,19.914677,79.919849,No,State Highway,18/04/2019,0,Rural,NA,primary,0,0,Rural_No,2019-04-18
+Case,MH,828,Farm Tractor,20.44021,79.99256,No,National Highway,29/03/2019,34200,Rural,"Victim was driving his tractor with one more person, but suddenly the buffalo came in between and to safe him he puts brake and the tractor rolls over, they both got injured and wee taken to hospital, there doctor checked and declared as dead of victim.",trunk,1,1,Rural_No,2019-03-29
+Control,MH,828,Mini-Truck,20.44021,79.99256,No,National Highway,29/03/2019,34200,Rural,NA,trunk,0,0,Rural_No,2019-03-29
+Case,MH,829,Farm Tractor,20.53104,79.98596,No,Expressway,11/04/2019,44100,Rural,"The 24 people were travelling in tractor including driver, due to driver's high speed, the tractor rolls over and they all got injured, they all were taken to hospital, there doctor checked and out of 24 3 were dead dead.",trunk,1,1,Rural_No,2019-04-11
+Control,MH,829,Truck,20.53104,79.98596,No,Expressway,11/04/2019,44100,Rural,NA,trunk,0,0,Rural_No,2019-04-11
+Case,MH,838,Farm Tractor,20.186598,80.03041,No,Others,10/04/2019,28800,Rural,"Victim was travelling in tractor with more 2 people and 1 driver, due to lost in control, the tractor rolls over and they got injured and 1 of them dead on spot.",trunk,1,1,Rural_No,2019-04-10
+Control,MH,838,Car,20.186598,80.03041,No,Others,10/04/2019,28800,Rural,NA,trunk,0,0,Rural_No,2019-04-10
+Case,MH,847,Farm Tractor,19.78322,76.90007,No,National Highway,17/04/2019,68400,Rural,"Victim was sitting in tractor with driver, due to high speed, the tractor rolls over on road, the victim was under the tractor and dead on spot.
+The trctor driver was not injured.",trunk,1,1,Rural_No,2019-04-17
+Control,MH,847,Car,19.78322,76.90007,No,National Highway,17/04/2019,68400,Rural,NA,trunk,0,0,Rural_No,2019-04-17
+Case,MH,874,Car,19.73008,75.833006,Yes,National Highway,24/02/2019,64800,Rural,"Victim was in car, the driver lost his control and car rolls over on road, the victim and other 4 people were injured and were taken to hospital.
+The victim  was taken to other hospital, there during treatment he ftaal.
+The car driver was not injured.",trunk,0,1,Rural_Yes,2019-02-24
+Control,MH,874,Car,19.73008,75.833006,Yes,National Highway,24/02/2019,64800,Rural,NA,trunk,0,0,Rural_Yes,2019-02-24
+Case,MH,911,Car,21.13809,78.932286,Yes,National Highway,09/03/2019,3600,Urban,"Victim was driving his car with his 4 friends, due to his high speed the car rolls over on road, they all got injured and the victim and one of hs friend dead on spot.
+The other 3 were injured.",trunk,0,1,Urban_Yes,2019-03-09
+Control,MH,911,Car,21.13809,78.932286,Yes,National Highway,09/03/2019,3600,Urban,NA,trunk,0,0,Urban_Yes,2019-03-09
+Case,MH,1043,Car,19.85174,75.29971,Yes,National Highway,12/03/2019,72900,Urban,"Victim was driving car with 7people, he lost his control on car and car rolls over o road, they all got injured and victim dead on spot.
+The all injured were taken to hospital.",trunk,0,1,Urban_Yes,2019-03-12
+Control,MH,1043,Car,19.85174,75.29971,Yes,National Highway,12/03/2019,72900,Urban,NA,trunk,0,0,Urban_Yes,2019-03-12
+Case,MH,1128,Farm Tractor,17.147444,74.326213,No,Others,05/03/2019,10800,Rural,"The tractor driver was driving his tractor du to losss of control , the tractor rolls over on road, he got injured and dead on spot.",trunk,1,1,Rural_No,2019-03-05
+Control,MH,1128,Mini-Truck,17.147444,74.326213,No,Others,05/03/2019,10800,Rural,NA,trunk,0,0,Rural_No,2019-03-05
+Case,MH,1157,Farm Tractor,17.23314,74.17915,Yes,National Highway,23/04/2019,66600,Urban,"Victim was driving his tractor, due to his hgh sped, he lost his control, and tractor rolls over, he got injured and was takent to hospital, there doctor checked and declared as dead.",trunk,1,1,Urban_Yes,2019-04-23
+Control,MH,1157,Car,17.23314,74.17915,Yes,National Highway,23/04/2019,66600,Urban,NA,trunk,0,0,Urban_Yes,2019-04-23
+Case,MH,1174,Truck,19.22461,72.977275,Yes,State Highway,22/03/2019,23400,Urban,"Victim was in truck, dur to driver's high speed, the truck rolls over on road, they both got injured and were taken to hospital, there doctor checked and declared as dead of victim.",primary,0,1,Urban_Yes,2019-03-22
+Control,MH,1174,Car,19.22461,72.977275,Yes,State Highway,22/03/2019,23400,Urban,NA,primary,0,0,Urban_Yes,2019-03-22
+Case,MH,1375,Truck,18.76954,75.25661,No,National Highway,15/05/2019,14400,Rural,"Victim was driving his truck, due to his high speed, the truck rolls over on road, he got injured and was taken to hospital, there doctor checked and declared as dead.",trunk,0,1,Rural_No,2019-05-15
+Control,MH,1375,Mini-Truck,18.76954,75.25661,No,National Highway,15/05/2019,14400,Rural,NA,trunk,0,0,Rural_No,2019-05-15
+Case,MH,1384,Car,18.77652,75.24938,No,National Highway,15/06/2019,82800,Rural,"Victim was sitting in car with his friend, due to driver's high speed, the car rolls over on road, they both got injured and were taken to different hospital, there during treatment he fatal.
+The other was getting treated.",trunk,0,1,Rural_No,2019-06-15
+Control,MH,1384,Car,18.77652,75.24938,No,National Highway,15/06/2019,82800,Rural,NA,trunk,0,0,Rural_No,2019-06-15
+Case,MH,1428,Car,19.94135,79.12318,Yes,State Highway,16/05/2019,84000,Rural,"Victim was sitting in his car, he lost his control, the car rolls over on road, he got injured and wa staeknt o hospital, there doctro declared as dead.",primary,0,1,Rural_Yes,2019-05-16
+Control,MH,1428,Truck,19.94135,79.12318,Yes,State Highway,16/05/2019,84000,Rural,NA,primary,0,0,Rural_Yes,2019-05-16
+Case,MH,1439,Truck,20.454232,79.921115,No,Others,16/05/2019,38700,Rural,"Victim was travelling in truck, the driver hits the pole and truck rolls over on road, the victim dead on spot, and other 10 were injured.
+The driver was not injured.",primary,0,1,Rural_No,2019-05-16
+Control,MH,1439,Mini-Truck,20.454232,79.921115,No,Others,16/05/2019,38700,Rural,NA,primary,0,0,Rural_No,2019-05-16
+Case,MH,1512,Car,18.86784,77.556356,No,Others,28/05/2019,65400,Rural,"Victim was driving car in high speed, the car rolls over on road, he got injured and was taken tp hospital, theer doctro checked and declared as dead.",secondary,0,1,Rural_No,2019-05-28
+Control,MH,1512,Mini-Truck,18.86784,77.556356,No,Others,28/05/2019,65400,Rural,NA,secondary,0,0,Rural_No,2019-05-28
+Case,MH,1528,Truck,18.97887,74.57188,Yes,State Highway,22/02/2019,55800,Urban,"VICTIM WAS SITTING IN TRUCK AND DUE TO HEAVY LOAD TRUCK WAS GOING BACKWARDS WHILW DRIVING.
+TO HELP THE DRIVER THE VICTIM GET DOWN AND TRIES TO KEEP STONES AT BACK TYRES WHILE KEEPING THEM THE DRIVER GETS IMBALANCE AND ROLL OVER THE TRUCK AND VICTIM OVER BACKSIDE DEAD ON SPOT.",trunk,0,1,Urban_Yes,2019-02-22
+Control,MH,1528,Car,18.97887,74.57188,Yes,State Highway,22/02/2019,55800,Urban,NA,trunk,0,0,Urban_Yes,2019-02-22
+Case,MH,1539,Car,18.86815,77.55647,No,Others,28/05/2019,65400,Rural,"Victim was driving his car, due to high speed the car rolls over and he got injured and was taken to hospital, there doctor checked and declared as dead.",secondary,0,1,Rural_No,2019-05-28
+Control,MH,1539,Car,18.86815,77.55647,No,Others,28/05/2019,65400,Rural,NA,secondary,0,0,Rural_No,2019-05-28
+Case,MH,1662,Car,17.02974,73.414382,No,Others,25/05/2019,16200,Rural,"Victim was driving his car with one more person, due to high speed, he hits the iron pole on side of road, and the car rolls over on road, they got injured and he dead on spot.",trunk,0,1,Rural_No,2019-05-25
+Control,MH,1662,Car,17.02974,73.414382,No,Others,25/05/2019,16200,Rural,NA,trunk,0,0,Rural_No,2019-05-25
+Case,MH,1692,Truck,17.59847,74.70367,No,Others,19/06/2019,21600,Rural,"Victim was driving his truck, the truck rolls over on road due to high speed, he got injured and was taken to hospital, there doctor checked and declared as dead.",secondary,0,1,Rural_No,2019-06-19
+Control,MH,1692,Mini-Truck,17.59847,74.70367,No,Others,19/06/2019,21600,Rural,NA,secondary,0,0,Rural_No,2019-06-19
+Case,MH,1708,Car,17.68708,74.0155,Yes,State Highway,18/05/2019,42300,Urban,"Victim was sitting in car with driver, due to high speed, the car rolls over and they both got injured and were taken to hospital, but te victim dead on spot.",primary,0,1,Urban_Yes,2019-05-18
+Control,MH,1708,Car,17.68708,74.0155,Yes,State Highway,18/05/2019,42300,Urban,NA,primary,0,0,Urban_Yes,2019-05-18
+Case,MH,1710,Truck,17.62384,74.01847,Yes,National Highway,17/05/2019,55800,Urban,"Victim was driving his truck in high speed, the truck rolls over on road, he got injured and was taken to Civil hospital Satara, there he treated some and was taken to Satara hospital Satara, there during treatment he fatal.",service,0,1,Urban_Yes,2019-05-17
+Control,MH,1710,Car,17.62384,74.01847,Yes,National Highway,17/05/2019,55800,Urban,NA,service,0,0,Urban_Yes,2019-05-17
+Case,MH,1725,Farm Tractor,17.27678,74.1852,No,Others,26/05/2019,42300,Urban,"Victim was driving his tractor, the tractor rolls over on road, he got stuck in that, he got injured and was taken to hospital, there doctor declared as dead.",trunk,1,1,Urban_No,2019-05-26
+Control,MH,1725,Truck,17.27678,74.1852,No,Others,26/05/2019,42300,Urban,NA,trunk,0,0,Urban_No,2019-05-26
+Case,MH,1807,Farm Tractor,21.115956,76.98243,No,Others,05/12/2018,55380,Rural,VICTIM WAS DRIVING HIS TRACTOR AND GOT IMMBALANCE OF HIMSELF AND TRACTOR GOT ROLL OVER AND DRIVER ALSO FELL DOWN DUE TO WHICH HE DEAD ON SPOT.,primary,1,1,Rural_No,2018-12-05
+Control,MH,1807,Car,21.115956,76.98243,No,Others,05/12/2018,55380,Rural,NA,primary,0,0,Rural_No,2018-12-05
+Case,MH,1856,Farm Tractor,19.80934,77.79914,No,Others,15/06/2019,47700,Rural,"Victim was driving his tractor in high speed, due to which the tractor rolls over on road, he got injured and dead on spot.",tertiary,1,1,Rural_No,2019-06-15
+Control,MH,1856,Mini-Truck,19.80934,77.79914,No,Others,15/06/2019,47700,Rural,NA,tertiary,0,0,Rural_No,2019-06-15
+Case,MH,2040,Car,19.29345,72.89044,No,Others,04/11/2021,68400,Rural,"Victim was driving his car, the car rolls over on road, he got injured and was taken to Shatabdi Hospital Kandivali, there during treatment he dead.",tertiary,0,1,Rural_No,2021-11-04
+Control,MH,2040,Car,19.29345,72.89044,No,Others,04/11/2021,68400,Rural,NA,tertiary,0,0,Rural_No,2021-11-04
+Case,MH,2075,Car,19.781271,79.36639,Yes,National Highway,23/07/2019,3600,Urban,"The victim was driving his car with more 2 people, they all got injured and were taken to hosptal, there doctor declared as dead.",trunk,0,1,Urban_Yes,2019-07-23
+Control,MH,2075,Truck,19.781271,79.36639,Yes,National Highway,23/07/2019,3600,Urban,NA,trunk,0,0,Urban_Yes,2019-07-23
+Case,MH,2092,Car,19.86549,78.57111,Yes,State Highway,21/11/2019,7200,Urban,"Both victims were travelling in car with more 2 people, due to driver's high speed, the car rolls over on road, they got injured and both victims dead on spot.
+The other were taken to hospital.",trunk,0,1,Urban_Yes,2019-11-21
+Control,MH,2092,Car,19.86549,78.57111,Yes,State Highway,21/11/2019,7200,Urban,NA,trunk,0,0,Urban_Yes,2019-11-21
+Case,MH,2160,Farm Tractor,19.85695,77.74035,No,Others,20/08/2019,49800,Rural,"Vctim was driving his tractor with more 2 peoeple, the driver lost his control on vehicle, the tractor rolls over on road, they all got injured and both the victim dead on spot.
+Theone of them was injured.",secondary,1,1,Rural_No,2019-08-20
+Control,MH,2160,Car,19.85695,77.74035,No,Others,20/08/2019,49800,Rural,NA,secondary,0,0,Rural_No,2019-08-20
+Case,MH,2266,Farm Tractor,21.1102,79.1361,Yes,Others,06/08/2019,63000,Urban,"Victim was driving his tractor, the vehicle rolls ver on road due to high speed, he got stuck under tractor and got injured an dead on spot.",trunk,1,1,Urban_Yes,2019-08-06
+Control,MH,2266,Mini-Truck,21.1102,79.1361,Yes,Others,06/08/2019,63000,Urban,NA,trunk,0,0,Urban_Yes,2019-08-06
+Case,MH,2368,Car,17.55326,74.05456,Yes,Others,26/06/2019,7200,Urban,"Victim was travelling in car with more 4 person and driver, the car rolls over on road due to high speed, they all got injured and were taken to hospital, there doctor declared as dead.",trunk,0,1,Urban_Yes,2019-06-26
+Control,MH,2368,Car,17.55326,74.05456,Yes,Others,26/06/2019,7200,Urban,NA,trunk,0,0,Urban_Yes,2019-06-26
+Case,MH,2386,Mini-Truck,18.11289,73.98943,Yes,Others,16/07/2019,68400,Urban,"Victim was driving his mini-truck due to high speed, the mini-truck rolls over on road, he got injured and was taken to hospital, there doctor cheked and declared as dead.",trunk,0,1,Urban_Yes,2019-07-16
+Control,MH,2386,Truck,18.11289,73.98943,Yes,Others,16/07/2019,68400,Urban,NA,trunk,0,0,Urban_Yes,2019-07-16
+Case,MH,2426,Mini-Truck,19.20491,72.99027,Yes,Others,27/08/2019,79200,Urban,"Victim was driving his mini-truck in high speed, the mini-truck rolls over on road, he stuck under that and dead on spot.",secondary,0,1,Urban_Yes,2019-08-27
+Control,MH,2426,Mini-Truck,19.20491,72.99027,Yes,Others,27/08/2019,79200,Urban,NA,secondary,0,0,Urban_Yes,2019-08-27
+Case,MH,2444,Mini-Truck,19.29915,73.58844,No,State Highway,14/10/2019,82800,Rural,"Victim was sitting in mini-truck with driver, the mini-truck rolls over on road, he got injured  dwas taken to hospital, there during treatment he fatal.",trunk,0,1,Rural_No,2019-10-14
+Control,MH,2444,Car,19.29915,73.58844,No,State Highway,14/10/2019,82800,Rural,NA,trunk,0,0,Rural_No,2019-10-14
+Case,MH,2453,Car,20.70385,78.92542,Yes,State Highway,17/07/2019,5400,Rural,"Victim was sittign in car with one more person and driver, the car rolls over on road due to high speed, they got injured and the victim dead on spot.",trunk,0,1,Rural_Yes,2019-07-17
+Control,MH,2453,Truck,20.70385,78.92542,Yes,State Highway,17/07/2019,5400,Rural,NA,trunk,0,0,Rural_Yes,2019-07-17
+Case,MH,2489,Mini-Truck,20.15839,78.6443,Yes,Others,26/06/2019,25200,Rural,"Victim was sitting in mini-truck with one more person, due to high speed, the mni-truck rolls over on road, they got injured and the victim was taken to hospital, there doctor declared as dead.",trunk,0,1,Rural_Yes,2019-06-26
+Control,MH,2489,Truck,20.15839,78.6443,Yes,Others,26/06/2019,25200,Rural,NA,trunk,0,0,Rural_Yes,2019-06-26
+Case,MH,2533,Farm Tractor,20.67314,76.86972,Yes,State Highway,01/05/2019,37800,Urban,"Victim was driving his tractor, due to high speed the tractor rolls over on road, he stuck under that and dead on spot.",trunk,1,1,Urban_Yes,2019-05-01
+Control,MH,2533,Truck,20.67314,76.86972,Yes,State Highway,01/05/2019,37800,Urban,NA,trunk,0,0,Urban_Yes,2019-05-01
+Case,MH,2682,Car,21.05898,79.11401,Yes,National Highway,24/10/2019,79200,Urban,"Victim was travelling in car with more 2 people and driver, the car rolls over on road due ot high speeeed, they got injured and the victim dead on spot.",trunk,0,1,Urban_Yes,2019-10-24
+Control,MH,2682,Mini-Truck,21.05898,79.11401,Yes,National Highway,24/10/2019,79200,Urban,NA,trunk,0,0,Urban_Yes,2019-10-24
+Case,MH,2850,Car,17.25217,74.178001,Yes,Others,26/09/2019,5400,Rural,"Victim was travelling in car with more 2 people, they got hit by some unknown vehicle, and due to which the car rolls over on road, they all got injured and the victim dead on spot.",trunk,0,1,Rural_Yes,2019-09-26
+Control,MH,2850,Mini-Truck,17.25217,74.178001,Yes,Others,26/09/2019,5400,Rural,NA,trunk,0,0,Rural_Yes,2019-09-26
+Case,MH,2908,Truck,20.4466,78.36395,No,National Highway,18/09/2019,19800,Rural,"Victim was driving his truck, due tot animal came in between, the truck rolls over on road, he got stuck unde the truck and dead on spot.",trunk,0,1,Rural_No,2019-09-18
+Control,MH,2908,Truck,20.4466,78.36395,No,National Highway,18/09/2019,19800,Rural,NA,trunk,0,0,Rural_No,2019-09-18
+Case,MH,2949,Car,18.55603,73.8473,Yes,National Highway,30/11/2019,27900,Urban,"Both victim were travelling in car, the car rolls over on road, they got inured and dead on spot.",trunk,0,1,Urban_Yes,2019-11-30
+Control,MH,2949,Car,18.55603,73.8473,Yes,National Highway,30/11/2019,27900,Urban,NA,trunk,0,0,Urban_Yes,2019-11-30
+Case,MH,2955,Farm Tractor,19.89094,74.6076,No,Others,07/12/2019,43200,Rural,"Victim was in tractor with driver, due to high speed the tractor rolls over on road, the victim stuck under vehicle and got injured, he was taken to hospital, there doctor declared as dead.",trunk,1,1,Rural_No,2019-12-07
+Control,MH,2955,Mini-Truck,19.89094,74.6076,No,Others,07/12/2019,43200,Rural,NA,trunk,0,0,Rural_No,2019-12-07
+Case,MH,3153,Mini-Truck,18.038009,75.24494,Yes,Others,17/11/2019,45000,Rural,"38 people were travelling in mini-truck, the mini-truck rolls over on road due to tyre blast, they all got injured and were taken to hospital, there during treatment he dead.",trunk,0,1,Rural_Yes,2019-11-17
+Control,MH,3153,Mini-Truck,18.038009,75.24494,Yes,Others,17/11/2019,45000,Rural,NA,trunk,0,0,Rural_Yes,2019-11-17
+Case,MH,3202,Farm Tractor,19.96468,79.29406,Yes,Others,16/11/2019,54000,Urban,"Victim was driving his tractor, the vehicle rolls over on road, he got stuck under tractor and got injured , he was taken to hospital, there doctor declared as dead.",primary,1,1,Urban_Yes,2019-11-16
+Control,MH,3202,Car,19.96468,79.29406,Yes,Others,16/11/2019,54000,Urban,NA,primary,0,0,Urban_Yes,2019-11-16
+Case,MH,3277,Truck,19.86987,75.66248,Yes,Others,29/12/2019,54000,Urban,"Victim was driving his truck with one more person, they got hit by other truck from front, thre truck rolls over on road, the driver dead on spot.
+The other driver was injured and was taken to hospital in Aurangabad.",trunk,0,1,Urban_Yes,2019-12-29
+Control,MH,3277,Car,19.86987,75.66248,Yes,Others,29/12/2019,54000,Urban,NA,trunk,0,0,Urban_Yes,2019-12-29
+Case,MH,3286,Mini-Truck,19.48798,75.69554,Yes,National Highway,15/11/2019,19800,Urban,"Victim was sitting in mini-truck wih driver, the mini-truck rolls over on road, he dead on spot.",trunk,0,1,Urban_Yes,2019-11-15
+Control,MH,3286,Truck,19.48798,75.69554,Yes,National Highway,15/11/2019,19800,Urban,NA,trunk,0,0,Urban_Yes,2019-11-15
+Case,MH,3360,Car,20.02135,73.74442,No,Others,14/12/2019,1800,Rural,"Both victims were in car, they fell down in river, and both dead on spot.",tertiary,0,1,Rural_No,2019-12-14
+Control,MH,3360,Car,20.02135,73.74442,No,Others,14/12/2019,1800,Rural,NA,tertiary,0,0,Rural_No,2019-12-14
+Case,MH,3419,Car,18.67111,73.70403,Yes,Expressway,27/12/2019,35400,Urban,"Victim was travelling in car with more 2 people, the driver hits the pole, and the car rolls over on road, they all got injured and were taken to hospital, there doctor declared as dead.",motorway,0,1,Urban_Yes,2019-12-27
+Control,MH,3419,Car,18.67111,73.70403,Yes,Expressway,27/12/2019,35400,Urban,NA,motorway,0,0,Urban_Yes,2019-12-27
+Case,MH,3438,Mini-Truck,18.6796,73.8386,Yes,Others,15/12/2019,25200,Urban,"Victim was sitting near driver, due to high speed the mini-truck rolls over on road, the victim dead on spot.",primary,0,1,Urban_Yes,2019-12-15
+Control,MH,3438,Car,18.6796,73.8386,Yes,Others,15/12/2019,25200,Urban,NA,primary,0,0,Urban_Yes,2019-12-15
+Case,MH,3603,Mini-Truck,19.93297,72.88542,No,Others,11/02/2021,41400,Urban,"Victim was driving his mini-truck, the mini-truk rolls over on road due to high apeed, he got injured and was taken to hospital, there doctor declared as dead.",primary,0,1,Urban_No,2021-02-11
+Control,MH,3603,Truck,19.93297,72.88542,No,Others,11/02/2021,41400,Urban,NA,primary,0,0,Urban_No,2021-02-11
+Case,MH,3617,Car,19.67891,73.00537,Yes,Others,11/09/2020,79200,Rural,"Victim wa driving his car, he was in high speed due to which the car rolls over on road, he got injured and was taken to hospital, there during treatment he dead.",primary,0,1,Rural_Yes,2020-09-11
+Control,MH,3617,Car,19.67891,73.00537,Yes,Others,11/09/2020,79200,Rural,NA,primary,0,0,Rural_Yes,2020-09-11
+Case,MH,3678,Farm Tractor,18.64641,74.05898,Yes,National Highway,17/01/2021,64800,Urban,"Victim was driving his tractor, he was in high speed and the tractor rolls over on road, he got injured and dead on spot.",trunk,1,1,Urban_Yes,2021-01-17
+Control,MH,3678,Car,18.64641,74.05898,Yes,National Highway,17/01/2021,64800,Urban,NA,trunk,0,0,Urban_Yes,2021-01-17
+Case,MH,3764,Farm Tractor,18.03448,74.60092,No,Others,05/01/2021,9000,Rural,"Victim was driving his tractor, he was in high speed, due to which the tractor rolls over on road, he got injured and dead on spot.",secondary,1,1,Rural_No,2021-01-05
+Control,MH,3764,Car,18.03448,74.60092,No,Others,05/01/2021,9000,Rural,NA,secondary,0,0,Rural_No,2021-01-05
+Case,MH,3952,Truck,20.02749,78.54298,No,National Highway,18/01/2021,72000,Urban,"Victim was in truck with driver, they were in high speed, they both got injured and the victim dead on spot.
+The driver was taken to Sub-District Hospital Pandharkwada.",trunk,0,1,Urban_No,2021-01-18
+Control,MH,3952,Truck,20.02749,78.54298,No,National Highway,18/01/2021,72000,Urban,NA,trunk,0,0,Urban_No,2021-01-18
+Case,MH,3963,Mini-Truck,19.45932,73.87292,Yes,Others,01/04/2021,63000,Rural,"Victim was travelling in mini-truck with more 15 people, the driver was in high speed, they got rolls over on road, the 7 people were injured and 1 was dead on spot.",tertiary,0,1,Rural_Yes,2021-04-01
+Control,MH,3963,Car,19.45932,73.87292,Yes,Others,01/04/2021,63000,Rural,NA,tertiary,0,0,Rural_Yes,2021-04-01
+Case,MH,4067,Mini-Truck,18.99755,74.30194,No,National Highway,16/04/2021,78300,Rural,"Victim was driving his mini-truck in high speed, he got injured and was taken to Pathor Hospital Parner, there during treatment he dead.",trunk,0,1,Rural_No,2021-04-16
+Control,MH,4067,Car,18.99755,74.30194,No,National Highway,16/04/2021,78300,Rural,NA,trunk,0,0,Rural_No,2021-04-16
+Case,MH,4448,Mini-Truck,18.95342,75.75731,No,Others,23/02/2021,50400,Rural,"Victim was travelling in mini-truck with one more person and driver, he was in high speed and the mini-truck rolls over on road, he got injured and was taken to Government Hopsital Beed, there during treatment he dead.",trunk,0,1,Rural_No,2021-02-23
+Control,MH,4448,Car,18.95342,75.75731,No,Others,23/02/2021,50400,Rural,NA,trunk,0,0,Rural_No,2021-02-23
+Case,MH,4629,Car,21.36232,79.91761,Yes,National Highway,15/10/2021,54000,Rural,"Victim was travelling in car with more 4 people with him, they were in speed and the car rolls over on road, they all got injured and the victim dead on spot.",trunk,0,1,Rural_Yes,2021-10-15
+Control,MH,4629,Car,21.36232,79.91761,Yes,National Highway,15/10/2021,54000,Rural,NA,trunk,0,0,Rural_Yes,2021-10-15
+Case,MH,4651,Farm Tractor,20.69203,75.23701,No,Others,09/10/2021,39600,Rural,"Victim was driving hia tractor in high speed, he got stuck under that and dead on spot.",tertiary,1,1,Rural_No,2021-10-09
+Control,MH,4651,Farm Tractor,20.69203,75.23701,No,Others,09/10/2021,39600,Rural,NA,tertiary,1,0,Rural_No,2021-10-09
+Case,MH,4722,Truck,16.73595,74.29343,Yes,Others,24/09/2021,10800,Rural,"Victim was travelling in ytruck eith driver, the truck rols over on road, they both gto injured and the victim dead on spot.",trunk,0,1,Rural_Yes,2021-09-24
+Control,MH,4722,Car,16.73595,74.29343,Yes,Others,24/09/2021,10800,Rural,NA,trunk,0,0,Rural_Yes,2021-09-24
+Case,MH,4894,Car,19.7879,76.88392,No,Others,26/10/2021,72000,Rural,"Victim was travelling in car with driver, they were in high speed and the car rols over on road, they both gto injured and were taken to Government Hospital Sengaon, there doctor declared as dead.",primary,0,1,Rural_No,2021-10-26
+Control,MH,4894,Farm Tractor,19.7879,76.88392,No,Others,26/10/2021,72000,Rural,NA,primary,1,0,Rural_No,2021-10-26
+Case,MH,4907,Farm Tractor,19.69987,77.46672,No,Others,27/11/2021,64800,Rural,"Victim was driving his tractor, he fell down due to high speed, he got injured and was taken to ik Hospital Hingoli, there during treatment he dead.",primary,1,1,Rural_No,2021-11-27
+Control,MH,4907,Car,19.69987,77.46672,No,Others,27/11/2021,64800,Rural,NA,primary,0,0,Rural_No,2021-11-27
+Case,MH,4955,Car,20.8914,75.20908,Yes,National Highway,07/11/2021,82800,Urban,"Victim was travelling in car with more 4 people and driver, the car rolls over on road due to high speed, they all got injured and the victim dead on spot.",trunk,0,1,Urban_Yes,2021-11-07
+Control,MH,4955,Truck,20.8914,75.20908,Yes,National Highway,07/11/2021,82800,Urban,NA,trunk,0,0,Urban_Yes,2021-11-07
+Case,MH,4978,Truck,19.8979,75.91175,Yes,National Highway,03/12/2021,77400,Rural,"Victim was driving his truck in high speed, the truck rolls over on road, he got stuck and dead on spot.",trunk,0,1,Rural_Yes,2021-12-03
+Control,MH,4978,Car,19.8979,75.91175,Yes,National Highway,03/12/2021,77400,Rural,NA,trunk,0,0,Rural_Yes,2021-12-03
+Case,MH,5110,Car,21.25769,78.7136,No,State Highway,04/12/2021,34200,Rural,"Victim was travelling in car with more 7 people,they were in high speed and the car rolls over on road, they all got injured and the victim dead on spot.",trunk,0,1,Rural_No,2021-12-04
+Control,MH,5110,Car,21.25769,78.7136,No,State Highway,04/12/2021,34200,Rural,NA,trunk,0,0,Rural_No,2021-12-04
+Case,MH,5140,Car,18.97488,77.43793,Yes,Others,21/11/2021,75600,Urban,"Both victims were travelling in car with more 3 people and driver, they were in high speed and due to which the car rolls over on road, they all got injured and the victims dead on spot.
+The other one injured was taken to Bojalvar Hospital nded and was released.",trunk,0,1,Urban_Yes,2021-11-21
+Control,MH,5140,Truck,18.97488,77.43793,Yes,Others,21/11/2021,75600,Urban,NA,trunk,0,0,Urban_Yes,2021-11-21
+Case,MH,5185,Mini-Truck,20.54903,74.53127,No,Others,27/12/2021,70200,Urban,"Victim was driving his mini-truck, he was in high speed and the mini-truck rolls over on road, he got injured and dead on spot.",unclassified,0,1,Urban_No,2021-12-27
+Control,MH,5185,Car,20.54903,74.53127,No,Others,27/12/2021,70200,Urban,NA,unclassified,0,0,Urban_No,2021-12-27
+Case,MH,5248,Mini-Truck,19.84433,73.99308,Yes,Others,05/11/2021,85500,Urban,"14 people were travelling in mini-truck, they were in higfh speed and got rolls over on road, they got got injured and was taken to SMBT Hospital, there during treatment the victim dead.
+The other 13 were getting treated.",secondary,0,1,Urban_Yes,2021-11-05
+Control,MH,5248,Car,19.84433,73.99308,Yes,Others,05/11/2021,85500,Urban,NA,secondary,0,0,Urban_Yes,2021-11-05
+Case,MH,5255,Mini-Truck,19.89131,73.93288,Yes,Others,14/11/2021,34200,Urban,"Victim was travelling in mini-truck with driver, they were in high speed and the mini-truck rolls over on road, he got injured and was taken to CNS Hospital shik, there doctor declared as dead.",trunk,0,1,Urban_Yes,2021-11-14
+Control,MH,5255,Truck,19.89131,73.93288,Yes,Others,14/11/2021,34200,Urban,NA,trunk,0,0,Urban_Yes,2021-11-14
+Case,MH,5435,Farm Tractor,21.13826,79.11197,No,Others,01/12/2021,68400,Urban,"Victim was driving his tractor, he was in high speed the tractor rolls over on road, he got injured and dead on spot.",secondary,1,1,Urban_No,2021-12-01
+Control,MH,5435,Car,21.13826,79.11197,No,Others,01/12/2021,68400,Urban,NA,secondary,0,0,Urban_No,2021-12-01
+Case,MH,5939,Truck,20.5175,76.20968,No,Others,02/02/2022,36000,Rural,"Victim was driving his truck, he was in high speed an dthe truck rolls over on road, he got injured and was taken to General Hospital Khamgaon, there doctor refeer to shift in Civil Hospital Jalgaon, there during treatment he dead.",trunk,0,1,Rural_No,2022-02-02
+Control,MH,5939,Car,20.5175,76.20968,No,Others,02/02/2022,36000,Rural,NA,trunk,0,0,Rural_No,2022-02-02
+Case,MH,5941,Mini-Truck,20.38896,76.37822,No,Others,08/02/2022,39600,Urban,"Victim was travelling in mini-truck wirth more 2 people, they got rolls over on road due to high speed, they got injured and the victim dead on spot.",trunk,0,1,Urban_No,2022-02-08
+Control,MH,5941,Truck,20.38896,76.37822,No,Others,08/02/2022,39600,Urban,NA,trunk,0,0,Urban_No,2022-02-08
+Case,MH,6066,Farm Tractor,21.82139,74.16097,No,State Highway,31/03/2022,73800,Rural,"Victim was driving his tractor, the vehicle rolls over on road due to high speed, he got injured and dead on spot.",primary,1,1,Rural_No,2022-03-31
+Control,MH,6066,Car,21.82139,74.16097,No,State Highway,31/03/2022,73800,Rural,NA,primary,0,0,Rural_No,2022-03-31
+Case,MH,6118,Car,19.93587,73.53469,No,Others,12/03/2022,50400,Urban,"Victim was driving his car with more 4 people, they were in high speed, they got rolla over on road , they got I njured and the victim was taken to Gov. Hospital Trimbakeshwar, there doctor refer to shift in Civil Hospital shik, there duoctor declared as dead.",residential,0,1,Urban_No,2022-03-12
+Control,MH,6118,Car,19.93587,73.53469,No,Others,12/03/2022,50400,Urban,NA,residential,0,0,Urban_No,2022-03-12
+Case,MH,6148,Truck,20.24816,73.54096,Yes,Others,08/04/2022,13500,Rural,"Victim was driving his truck, the truck rolls over on road due to high speed, he got stuck and dead on spot.",tertiary,0,1,Rural_Yes,2022-04-08
+Control,MH,6148,Mini-Truck,20.24816,73.54096,Yes,Others,08/04/2022,13500,Rural,NA,tertiary,0,0,Rural_Yes,2022-04-08
+Case,MH,6194,Car,20.25587,73.94507,No,National Highway,01/04/2022,55800,Rural,"Victim was travelling in car, they were in high speed, the car rolls over on road, he got injured and was taken to Mediucal Hospital shik, there during treatment he dead.",trunk,0,1,Rural_No,2022-04-01
+Control,MH,6194,Car,20.25587,73.94507,No,National Highway,01/04/2022,55800,Rural,NA,trunk,0,0,Rural_No,2022-04-01
+Case,MH,6241,Car,19.92031,74.48396,No,Others,15/04/2022,57600,Rural,"Victim was travelling in car with more 2 people, they were in high speed and the car rolls over on road, all 3 got injured and was taken to Ashoka Hospital shik, there doctor refer tos hift in Birla Hospital shik, there during treatment he dead.",trunk,0,1,Rural_No,2022-04-15
+Control,MH,6241,Truck,19.92031,74.48396,No,Others,15/04/2022,57600,Rural,NA,trunk,0,0,Rural_No,2022-04-15
+Case,MH,6314,Farm Tractor,18.20594,76.04121,Yes,Others,22/03/2022,7200,Rural,"Victim was travelling in tractor, they were in speed the tractor rolls over on road, he got injured and dead on spot.",residential,1,1,Rural_Yes,2022-03-22
+Control,MH,6314,Car,18.20594,76.04121,Yes,Others,22/03/2022,7200,Rural,NA,residential,0,0,Rural_Yes,2022-03-22
+Case,MH,6321,Car,18.51808,75.76733,Yes,Others,25/02/2022,59400,Urban,"Victim was driving his M2W with more 4 people, they hit the M2W from behind, and the car rolls over on road, they all got injured and were taken to Government Hospital Osmabad, there during treatment he dead.",trunk,0,1,Urban_Yes,2022-02-25
+Control,MH,6321,Truck,18.51808,75.76733,Yes,Others,25/02/2022,59400,Urban,NA,trunk,0,0,Urban_Yes,2022-02-25
+Case,MH,6428,Car,19.20438,76.71814,No,Others,06/04/2022,10800,Rural,"Victim was travelling in car, they were in speed and the car rolls over on road, he got injured and was taken to ICU Hospital Parbhani, there doctor declared as dead.",primary,0,1,Rural_No,2022-04-06
+Control,MH,6428,Farm Tractor,19.20438,76.71814,No,Others,06/04/2022,10800,Rural,NA,primary,1,0,Rural_No,2022-04-06
+Case,MH,6533,Truck,18.4493,73.85558,Yes,Others,18/03/2022,300,Urban,"Victim  was travelling in truck with driver, they were in high speed the truck rolls over on road, they got injured and the victim was taken to Sasoon Hospital Pune, there doctor declared as dead.",trunk,0,1,Urban_Yes,2022-03-18
+Control,MH,6533,Truck,18.4493,73.85558,Yes,Others,18/03/2022,300,Urban,NA,trunk,0,0,Urban_Yes,2022-03-18
+Case,MH,6585,Car,18.26082,74.34536,No,Others,18/01/2022,81000,Rural,"Both victims were travelling in car with one more person and driver, they were in high speed and the car rolls over on road, they got injured and 2 victims dead on spot.",residential,0,1,Rural_No,2022-01-18
+Control,MH,6585,Car,18.26082,74.34536,No,Others,18/01/2022,81000,Rural,NA,residential,0,0,Rural_No,2022-01-18
+Case,MH,6652,Mini-Truck,18.84206,73.88113,Yes,Others,22/03/2022,45000,Rural,"Victim  was driving his mini-truck, he was in high speed and rolls over on road, he got injured and was taken to Dr. Baambale Hospital Khed, there during treatment he dead.",tertiary,0,1,Rural_Yes,2022-03-22
+Control,MH,6652,Truck,18.84206,73.88113,Yes,Others,22/03/2022,45000,Rural,NA,tertiary,0,0,Rural_Yes,2022-03-22
+Case,MH,6712,Car,18.77703,73.09539,No,Others,26/03/2022,35100,Rural,"Victim was travelling in car with more 2 people, they hit the divider and rolls over on road, they got injured and the victim dead on spot.",trunk,0,1,Rural_No,2022-03-26
+Control,MH,6712,Car,18.77703,73.09539,No,Others,26/03/2022,35100,Rural,NA,trunk,0,0,Rural_No,2022-03-26
+Case,MH,6736,Car,18.79392,73.2807,No,State Highway,23/04/2022,77400,Rural,"Victim was travelling in car, they rolls over on road due to high speed, he got injured and was taken to Khalapur Gov. Hospital, there doctor declared as dead.",trunk,0,1,Rural_No,2022-04-23
+Control,MH,6736,Car,18.79392,73.2807,No,State Highway,23/04/2022,77400,Rural,NA,trunk,0,0,Rural_No,2022-04-23
+Case,MH,6748,Car,17.04867,73.58742,No,Others,26/05/2022,85500,Rural,"Both victims were travelling in car, they rolls over on road, they got injured and dead on spot.",tertiary,0,1,Rural_No,2022-05-26
+Control,MH,6748,Mini-Truck,17.04867,73.58742,No,Others,26/05/2022,85500,Rural,NA,tertiary,0,0,Rural_No,2022-05-26
+Case,MH,6823,Farm Tractor,17.14618,74.95138,No,Others,07/06/2022,61200,Rural,"Victim was driving his tractor, he was in high speed and rolls over on road, he got in jured and was taken to Rural Hospital Jat, there doctor declared as dead.",trunk,1,1,Rural_No,2022-06-07
+Control,MH,6823,Car,17.14618,74.95138,No,Others,07/06/2022,61200,Rural,NA,trunk,0,0,Rural_No,2022-06-07
+Case,MH,6850,Car,17.59365,74.19257,No,Others,20/06/2022,84600,Rural,"Victim was travelling in car with more 5 people, they were in high speed and rolls over on road, they got injured and the victim was taken to Civil Hospital Satara, there doctor refer to shift in Yashwant Hospital Satara, there doctor declared a sdead.",primary,0,1,Rural_No,2022-06-20
+Control,MH,6850,Truck,17.59365,74.19257,No,Others,20/06/2022,84600,Rural,NA,primary,0,0,Rural_No,2022-06-20
+Case,MH,7055,Car,19.18884,72.96373,Yes,Others,25/05/2022,9900,Urban,"Victim  was travelling in car with more 5 people, they were in high speed and the car rolls over on road, the victim was taken to Madhyavarti Hospital Ulhasgar, there during treatment he dead.",trunk_link,0,1,Urban_Yes,2022-05-25
+Control,MH,7055,Car,19.18884,72.96373,Yes,Others,25/05/2022,9900,Urban,NA,trunk_link,0,0,Urban_Yes,2022-05-25
+Case,MH,7126,Mini-Truck,19.28267,73.10411,Yes,National Highway,16/12/2022,32400,Urban,"Victim was travelling in mini-truck, they were in high speed and rolls over on road, they got injured an dwas taken to Ameen Hospital Mumbai, there during treatment he dead.",trunk,0,1,Urban_Yes,2022-12-16
+Control,MH,7126,Car,19.28267,73.10411,Yes,National Highway,16/12/2022,32400,Urban,NA,trunk,0,0,Urban_Yes,2022-12-16
+Case,MH,7127,Truck,20.81316,78.6872,Yes,Others,18/05/2022,21600,Urban,"Victim was driivng his truck, he got hit by other truck from front , he got injured and rolls over on road dead on spot.",trunk,0,1,Urban_Yes,2022-05-18
+Control,MH,7127,Farm Tractor,20.81316,78.6872,Yes,Others,18/05/2022,21600,Urban,NA,trunk,1,0,Urban_Yes,2022-05-18
+Case,MH,7161,Truck,20.81534,78.6889,No,Others,18/05/2022,21600,Urban,"Victim was driving his truck, due to high speed he rolls over on road and dead on spot.",trunk,0,1,Urban_No,2022-05-18
+Control,MH,7161,Farm Tractor,20.81534,78.6889,No,Others,18/05/2022,21600,Urban,NA,trunk,1,0,Urban_No,2022-05-18
+Case,MH,7290,Farm Tractor,18.46719,76.59361,No,State Highway,20/11/2019,1800,Urban,"Victim was driving his tractor, he was in high speed, the tractor rolls over on road , he stuck under that and dead on spot.",trunk,1,1,Urban_No,2019-11-20
+Control,MH,7290,Car,18.46719,76.59361,No,State Highway,20/11/2019,1800,Urban,NA,trunk,0,0,Urban_No,2019-11-20
+Case,MH,7302,Truck,19.26871,73.08393,Yes,Others,23/07/2022,46800,Urban,"Victim was driving his truck, he got rolls over on road due to high speed, he got injured and was taken to IGM Hospital Bhiwandi, there doctor declared as dead.",residential,0,1,Urban_Yes,2022-07-23
+Control,MH,7302,Car,19.26871,73.08393,Yes,Others,23/07/2022,46800,Urban,NA,residential,0,0,Urban_Yes,2022-07-23
+Case,MH,7348,Truck,19.67325,73.50277,No,State Highway,12/07/2022,18000,Urban,"Victim was driving his truck, he rolls over on road due to high speed, he got injured and was takne to Prathmik Arogya Kendra Kasara, there doctor declared as dead.",trunk,0,1,Urban_No,2022-07-12
+Control,MH,7348,Car,19.67325,73.50277,No,State Highway,12/07/2022,18000,Urban,NA,trunk,0,0,Urban_No,2022-07-12
+Case,MH,7369,Truck,20.69213,78.5418,No,National Highway,14/08/2022,9000,Rural,"Victim was travelling in truck, they rolls over on road due to high speed, he got stuck and dead on spot.",secondary,0,1,Rural_No,2022-08-14
+Control,MH,7369,Bus,20.69213,78.5418,No,National Highway,14/08/2022,9000,Rural,NA,secondary,0,0,Rural_No,2022-08-14
+Case,MH,7396,Car,20.59328,77.79297,No,State Highway,20/06/2022,34200,Rural,"Victim was travelling in car with more 4 people, they got rolls over on road due ot high speed, they got injured and the victim was taken to Sawangi Meghe Hospital , there during treatment he dead.",trunk,0,1,Rural_No,2022-06-20
+Control,MH,7396,Truck,20.59328,77.79297,No,State Highway,20/06/2022,34200,Rural,NA,trunk,0,0,Rural_No,2022-06-20
+Case,MH,7466,Truck,20.06203,78.46576,No,Others,30/07/2022,54000,Rural,"Victim was driving his truck, he rolls over on road, he got injured and dead on spot.",secondary,0,1,Rural_No,2022-07-30
+Control,MH,7466,Car,20.06203,78.46576,No,Others,30/07/2022,54000,Rural,NA,secondary,0,0,Rural_No,2022-07-30
+Case,MH,7476,Bus,17.56124,76.12762,Yes,Others,12/09/2022,18000,Urban,"Victim was travelling in bus with more 5 people, they rolls over on road due ot high speed, they got injured and the victim dead on spot.",trunk,0,1,Urban_Yes,2022-09-12
+Control,MH,7476,Car,17.56124,76.12762,Yes,Others,12/09/2022,18000,Urban,NA,trunk,0,0,Urban_Yes,2022-09-12
+Case,MH,7602,Truck,20.84461,78.80364,Yes,Others,23/10/2022,68400,Rural,"Victim was driving his truck, he rolls over on road due ot higgh speed, he got injured and was taken to Kasturba Hospital Sewagram, there doctor declared as dead.",trunk,0,1,Rural_Yes,2022-10-23
+Control,MH,7602,Truck,20.84461,78.80364,Yes,Others,23/10/2022,68400,Rural,NA,trunk,0,0,Rural_Yes,2022-10-23
+Case,MH,7609,Truck,20.78002,78.66192,No,Others,24/09/2022,46800,Rural,"Victim was travelling in truck, they rolls over on road due to high speed, he got injured and dead on spot.",residential,0,1,Rural_No,2022-09-24
+Control,MH,7609,Mini-Truck,20.78002,78.66192,No,Others,24/09/2022,46800,Rural,NA,residential,0,0,Rural_No,2022-09-24
+Case,MH,7619,Truck,20.72194,78.56863,Yes,Others,19/09/2022,52200,Urban,"Victim was driving his truck, he got rolls over on road due to high speed, he got injured and was taken to Medical College Ranjangaon, there doctor declared as dead,.",trunk,0,1,Urban_Yes,2022-09-19
+Control,MH,7619,Car,20.72194,78.56863,Yes,Others,19/09/2022,52200,Urban,NA,trunk,0,0,Urban_Yes,2022-09-19
+Case,MH,7623,Car,20.73795,78.57213,No,Others,26/10/2022,68400,Rural,"Both victims were in car, they rolls over on road due to high speed, they got injured and dead on spot.",secondary,0,1,Rural_No,2022-10-26
+Control,MH,7623,Truck,20.73795,78.57213,No,Others,26/10/2022,68400,Rural,NA,secondary,0,0,Rural_No,2022-10-26
+Case,MH,7657,Car,20.16757,78.14786,Yes,Others,18/03/2022,77400,Urban,"Victim was travelling in car, due to high pseed car rolls over on road, he got in jured and was taken to Gov. Hospital Yavatmal, there doctor refer to shift in Medicl College gpur, there during treatment he dead.",primary,0,1,Urban_Yes,2022-03-18
+Control,MH,7657,Car,20.16757,78.14786,Yes,Others,18/03/2022,77400,Urban,NA,primary,0,0,Urban_Yes,2022-03-18
+Case,MH,7695,Mini-Truck,20.53682,78.21122,No,State Highway,02/10/2022,69360,Rural,"Victim was travelling in mini-truck with more 21 people, they were in high speed and rolls over on road, they got injured and were taken to Gov. Hospital Yavatmal, there dcotor declared as dead.",primary,0,1,Rural_No,2022-10-02
+Control,MH,7695,Car,20.53682,78.21122,No,State Highway,02/10/2022,69360,Rural,NA,primary,0,0,Rural_No,2022-10-02
+Case,MH,7699,Car,20.53583,78.21703,No,State Highway,08/10/2022,81000,Rural,"Victim was travelling in car, due to high speed the car rolls over on road, she got injured and was taken to Gov. Hospital Yavatmal, there doctor declared as dead.",primary,0,1,Rural_No,2022-10-08
+Control,MH,7699,Bus,20.53583,78.21703,No,State Highway,08/10/2022,81000,Rural,NA,primary,0,0,Rural_No,2022-10-08
+Case,MH,7768,Farm Tractor,18.74539,76.37761,No,Others,30/09/2022,18000,Rural,"Both victims were travelling in tractor with more 15 people, they rolls over on road due to high speed, they got injured and were taken to Gov. Hospital Ambajogai, there doctor declared as dead of one victim and other was dead during treatment.",unclassified,1,1,Rural_No,2022-09-30
+Control,MH,7768,Car,18.74539,76.37761,No,Others,30/09/2022,18000,Rural,NA,unclassified,0,0,Rural_No,2022-09-30
+Case,MH,7837,Car,20.36988,76.32978,Yes,State Highway,08/10/2022,36000,Urban,"Victim was travelling in car, the car rolls over on road due to high speed, he got injured and was taken to Apex Hospital Aurangabad, there during treatment he dead.",trunk,0,1,Urban_Yes,2022-10-08
+Control,MH,7837,Farm Tractor,20.36988,76.32978,Yes,State Highway,08/10/2022,36000,Urban,NA,trunk,1,0,Urban_Yes,2022-10-08
+Case,MH,7847,Truck,20.01879,79.21036,Yes,National Highway,19/12/2022,21600,Rural,"Victim was driving his truck, he rolls over on road, he got injured and dead on spot.",trunk,0,1,Rural_Yes,2022-12-19
+Control,MH,7847,Car,20.01879,79.21036,Yes,National Highway,19/12/2022,21600,Rural,NA,trunk,0,0,Rural_Yes,2022-12-19
+Case,MH,7858,Truck,19.92651,79.22469,No,Others,18/12/2022,34200,Rural,"Both victims were in truck, they rolls over on road due to high speed, they got injured and were taken to Gov. Hospital Chandrapur, there doctor declared as dead.",tertiary,0,1,Rural_No,2022-12-18
+Control,MH,7858,Bus,19.92651,79.22469,No,Others,18/12/2022,34200,Rural,NA,tertiary,0,0,Rural_No,2022-12-18
+Case,MH,7882,Truck,20.26619,79.03759,No,State Highway,28/11/2022,54000,Rural,"Victim was travelling in truck, due to high speed the truck rolls over on road, he got injured and was taken to gov. Hospital Warora, there doctor declared as dead.",trunk,0,1,Rural_No,2022-11-28
+Control,MH,7882,Truck,20.26619,79.03759,No,State Highway,28/11/2022,54000,Rural,NA,trunk,0,0,Rural_No,2022-11-28
+Case,MH,7937,Bus,20.96899,74.31996,No,State Highway,02/12/2022,43200,Rural,"Both victims were travelling in bus , due to high speed the bus rolls over on road, they got injured and dead on spot.
+The other 20 people were injured.",unclassified,0,1,Rural_No,2022-12-02
+Control,MH,7937,Mini-Truck,20.96899,74.31996,No,State Highway,02/12/2022,43200,Rural,NA,unclassified,0,0,Rural_No,2022-12-02
+Case,MH,7978,Farm Tractor,17.84894,75.2976,Yes,Others,13/12/2022,83700,Rural,"8 people were travelling in tractor with driver, they were in high speed and rolls over on road , they got injured and were taken to Rural Hospital Karkamb, there doctor declared 4 as dead.
+The other 4 were taken to Civil Hospital Solapur for further treatment.",trunk,1,1,Rural_Yes,2022-12-13
+Control,MH,7978,Mini-Truck,17.84894,75.2976,Yes,Others,13/12/2022,83700,Rural,NA,trunk,0,0,Rural_Yes,2022-12-13
+Case,MH,8049,Car,17.76587,75.68392,No,Others,16/11/2022,3900,Rural,"Victim was driving his car with more 2 people, they rolls over on road due to high speed, they got injured and were taken to Civil Hospital Solapur, there doctor declared as dead.",tertiary,0,1,Rural_No,2022-11-16
+Control,MH,8049,Car,17.76587,75.68392,No,Others,16/11/2022,3900,Rural,NA,tertiary,0,0,Rural_No,2022-11-16
+Case,MH,8058,Car,17.77472,75.51458,Yes,State Highway,17/12/2022,37800,Urban,"Both victims were travelling in car with more 3 people and driver, they rolls over on road due to high speed, they gt injured and the victims dead on spot.
+The other 4 were taken to rute Hospital Mohol.",trunk,0,1,Urban_Yes,2022-12-17
+Control,MH,8058,Car,17.77472,75.51458,Yes,State Highway,17/12/2022,37800,Urban,NA,trunk,0,0,Urban_Yes,2022-12-17
+Case,MH,8115,Farm Tractor,18.01715,74.30382,Yes,Others,19/12/2022,36000,Rural,"Victim was driving his tractor, he was in high speed and rolls over on road due to high speed, he got injured and dead on spot.",trunk,1,1,Rural_Yes,2022-12-19
+Control,MH,8115,Car,18.01715,74.30382,Yes,Others,19/12/2022,36000,Rural,NA,trunk,0,0,Rural_Yes,2022-12-19
+Case,MH,8179,Car,18.0329,76.22144,Yes,Others,22/11/2022,44700,Rural,"Victim was driving his car, he was in high speed and rolls over on road, he got injured and was taken to Civil Hospital Solapur, there during treatment he dead.",trunk,0,1,Rural_Yes,2022-11-22
+Control,MH,8179,Mini-Truck,18.0329,76.22144,Yes,Others,22/11/2022,44700,Rural,NA,trunk,0,0,Rural_Yes,2022-11-22
+Case,MH,8185,Car,18.2771,76.03856,No,Others,05/11/2022,46200,Rural,"Victim was driving his car, he got hit by other car from front coming from wrong side, he rolls over on road, got injured and dead on spot.",tertiary,0,1,Rural_No,2022-11-05
+Control,MH,8185,Car,18.2771,76.03856,No,Others,05/11/2022,46200,Rural,NA,tertiary,0,0,Rural_No,2022-11-05
+Case,MH,8290,Truck,21.35537,79.31601,No,State Highway,01/12/2022,30600,Rural,"Victim was driving his truck, he was in high speed and rolls over on road, he got injured and dead on spot.",primary,0,1,Rural_No,2022-12-01
+Control,MH,8290,Farm Tractor,21.35537,79.31601,No,State Highway,01/12/2022,30600,Rural,NA,primary,1,0,Rural_No,2022-12-01
+Case,MH,8345,Truck,20.838719,77.719407,Yes,State Highway,23/01/2019,84600,Rural,"Victim was driving truck with high speed and irresposibly.
+Truck got rollover due to the high speed and victim got injured and died during the treatment.",primary,0,1,Rural_Yes,2019-01-23
+Control,MH,8345,Truck,20.838719,77.719407,Yes,State Highway,23/01/2019,84600,Rural,NA,primary,0,0,Rural_Yes,2019-01-23
+Case,MH,8395,Truck,20.44986,76.462378,No,Others,25/02/2019,52200,Rural,"The victim was driving the truck rashly and irresponsibly and the truck fell about 12 to 15 feet.
+The victim suffered injuries and was taken to the government hospital in Chikhli. The doctor examined him and said that he had died.",trunk,0,1,Rural_No,2019-02-25
+Control,MH,8395,Car,20.44986,76.462378,No,Others,25/02/2019,52200,Rural,NA,trunk,0,0,Rural_No,2019-02-25
+Case,MH,8444,Truck,20.550959,74.95922,Yes,State Highway,21/01/2019,84600,Rural,"Victim was driving truck with high speed and truck got rolled over.
+Victim fell on road. He got injured and died on the spot.",trunk,0,1,Rural_Yes,2019-01-21
+Control,MH,8444,Mini-Truck,20.550959,74.95922,Yes,State Highway,21/01/2019,84600,Rural,NA,trunk,0,0,Rural_Yes,2019-01-21
+Case,MH,8538,Car,21.38875,78.91939,Yes,State Highway,05/01/2019,25200,Rural,"The victim was traveling in a car with his friends.
+The driver of the car drives the car too fast and irresponsibly.
+The driver lost control of the vehicle.
+Due to high speed, the car overturned.
+The victim died on the spot while 4 other members were injured and the driver was also injured.",primary,0,1,Rural_Yes,2019-01-05
+Control,MH,8538,Mini-Truck,21.38875,78.91939,Yes,State Highway,05/01/2019,25200,Rural,NA,primary,0,0,Rural_Yes,2019-01-05
+Case,MH,8573,Car,20.587479,74.49769,No,State Highway,31/12/2018,66600,Rural,"Victim was travlling in car. And the driver of car drives the car with high speed and irresponsibly.
+Due to the high speed car got rolled over.
+Victim was injured and died on the spot. While the driver of car got injured.",primary,0,1,Rural_No,2018-12-31
+Control,MH,8573,Car,20.587479,74.49769,No,State Highway,31/12/2018,66600,Rural,NA,primary,0,0,Rural_No,2018-12-31
+Case,MH,8878,Mini-Truck,19.2663,73.2498,No,Others,26/02/2019,45000,Rural,"Victim was travlling mini truck with 3 members with high speed and irresponsibly.
+Due to the high speed mini truck got rolled over.
+All was fell on road and got injured.
+They were taken to the Rural Hospital Goveli.
+Doctor cheked victim and declred dead.",trunk,0,1,Rural_No,2019-02-26
+Control,MH,8878,Car,19.2663,73.2498,No,Others,26/02/2019,45000,Rural,NA,trunk,0,0,Rural_No,2019-02-26
+Case,MH,8894,Truck,20.60395,77.745184,Yes,Others,06/03/2019,25200,Rural,Victim was travlling in truck and truck got rolled over victim was injured and dead on the spot.,motorway,0,1,Rural_Yes,2019-03-06
+Control,MH,8894,Truck,20.60395,77.745184,Yes,Others,06/03/2019,25200,Rural,NA,motorway,0,0,Rural_Yes,2019-03-06
+Case,MH,8904,Car,20.75317,77.8881,No,Others,06/04/2019,72000,Rural,"Victim was travlling in car and car got rolled over due to the high speed.
+Victim was injured and dead on the spot.",tertiary,0,1,Rural_No,2019-04-06
+Control,MH,8904,Farm Tractor,20.75317,77.8881,No,Others,06/04/2019,72000,Rural,NA,tertiary,1,0,Rural_No,2019-04-06
+Case,MH,8917,Farm Tractor,21.333508,77.99767,No,State Highway,05/04/2019,72000,Rural,"Victim was travlling in tractor with high speed. And tractor got rolled over.
+Victim was fell on road and got died on the spot.",trunk,1,1,Rural_No,2019-04-05
+Control,MH,8917,Car,21.333508,77.99767,No,State Highway,05/04/2019,72000,Rural,NA,trunk,0,0,Rural_No,2019-04-05
+Case,MH,8933,Mini-Truck,20.3077,75.653143,Yes,Others,08/04/2019,82800,Rural,"Victim and another 2members was travlling in mini truck with high speed.
+And mini truck got rolled over.
+All was injured and taken to the Gov hospital phulambri.
+ Doctor cheked victim and declred dead while another 2 was shifted to the ajintha hospital.",secondary,0,1,Rural_Yes,2019-04-08
+Control,MH,8933,Mini-Truck,20.3077,75.653143,Yes,Others,08/04/2019,82800,Rural,NA,secondary,0,0,Rural_Yes,2019-04-08
+Case,MH,8952,Truck,20.082128,75.3389,No,National Highway,04/04/2019,50400,Rural,"Victim was travlling in truck with another 3 members.
+Truck driver drives the truck with high speed and truck got rooled over.
+All was injured and taken to the Rural Hospital phulbri.
+During treatment  victim got dead while another 1 member was shifted to the ghati hospital.",trunk,0,1,Rural_No,2019-04-04
+Control,MH,8952,Car,20.082128,75.3389,No,National Highway,04/04/2019,50400,Rural,NA,trunk,0,0,Rural_No,2019-04-04
+Case,MH,8990,Mini-Truck,20.144136,76.57154,No,Others,28/02/2019,70200,Rural,"Victim was travlling in mini truck and got hit to the auto from front side.
+Victim was died on the spot and another member of mini truck got injured.",residential,0,1,Rural_No,2019-02-28
+Control,MH,8990,Truck,20.144136,76.57154,No,Others,28/02/2019,70200,Rural,NA,residential,0,0,Rural_No,2019-02-28
+Case,MH,9078,Farm Tractor,21.06654,75.3698,No,Others,18/03/2019,61200,Rural,"Victim was travlling on tractor and tractor got rolled over and fell in the river.
+Victim was injured and taken to the civil hospital jalgaon.
+He got died during treatment.",tertiary,1,1,Rural_No,2019-03-18
+Control,MH,9078,Car,21.06654,75.3698,No,Others,18/03/2019,61200,Rural,NA,tertiary,0,0,Rural_No,2019-03-18
+Case,MH,9080,Car,20.62727,75.01483,No,Others,23/01/2019,2700,Rural,"Victim was travlling car with another member with high speed.
+Due to the high speed car got rolled over.
+Victim got injured and taken to the Vighnharta hospital pachora then shifted to the km hospital mumbai.
+During treatment he got died.",tertiary,0,1,Rural_No,2019-01-23
+Control,MH,9080,Mini-Truck,20.62727,75.01483,No,Others,23/01/2019,2700,Rural,NA,tertiary,0,0,Rural_No,2019-01-23
+Case,MH,9083,Truck,21.096972,76.077993,No,State Highway,17/03/2019,45000,Rural,"victim was travlling in truck with high speed. Truck got rolled over and victim got injured he was taken to th Gov hospital muktaigar.
+Doctor cheked victim and declred dead.",tertiary,0,1,Rural_No,2019-03-17
+Control,MH,9083,Car,21.096972,76.077993,No,State Highway,17/03/2019,45000,Rural,NA,tertiary,0,0,Rural_No,2019-03-17
+Case,MH,9157,Truck,21.41689,78.9848,Yes,Others,05/03/2019,10800,Rural,"Victim was travlling in truck and track got rolled over.
+Victim was injured and dead on the spot.",unclassified,0,1,Rural_Yes,2019-03-05
+Control,MH,9157,Mini-Truck,21.41689,78.9848,Yes,Others,05/03/2019,10800,Rural,NA,unclassified,0,0,Rural_Yes,2019-03-05
+Case,MH,9262,Car,20.632592,74.042151,No,Others,10/03/2019,43260,Rural,"Victim was travlling in car and car tyre was blast and car got rolled over.
+Victim was injured and taken to the Gov hospital sata.
+Docter cheked victim and declred dead.",primary,0,1,Rural_No,2019-03-10
+Control,MH,9262,Car,20.632592,74.042151,No,Others,10/03/2019,43260,Rural,NA,primary,0,0,Rural_No,2019-03-10
+Case,MH,9292,Car,20.404978,73.8057,No,National Highway,22/04/2019,61200,Rural,"Victim was travlling in car and car got rolled over.
+Victim was died on the spot while another 2 memebers were injured and taken to the Gov hospital vani.",trunk,0,1,Rural_No,2019-04-22
+Control,MH,9292,Car,20.404978,73.8057,No,National Highway,22/04/2019,61200,Rural,NA,trunk,0,0,Rural_No,2019-04-22
+Case,MH,9550,Car,18.77143,73.33404,Yes,State Highway,04/01/2019,39600,Rural,"Victims was travlling in car and got hit by truck. And then truck got hit to the another 2 cars.
+Both victim was died on the spot and another 1 car member was died on the spot while another 1 car members were injured.",motorway,0,1,Rural_Yes,2019-01-04
+Control,MH,9550,Bus,18.77143,73.33404,Yes,State Highway,04/01/2019,39600,Rural,NA,motorway,0,0,Rural_Yes,2019-01-04
+Case,MH,9553,Mini-Truck,20.7754,78.14108,No,Others,26/05/2019,61200,Rural,"Victim was travlling in mini truck with 2 members and truck got rolled over.
+All were injured and Victim and 1 member were taken to the suyash hospital and 1 was taken to the Dental Hospital. Amravti.
+Victim got died during treatment.",secondary,0,1,Rural_No,2019-05-26
+Control,MH,9553,Car,20.7754,78.14108,No,Others,26/05/2019,61200,Rural,NA,secondary,0,0,Rural_No,2019-05-26
+Case,MH,9558,Truck,21.26623,77.34938,No,Others,25/05/2019,68400,Rural,"Victim was travlling in truck with 1 member and truck got rolled over.
+Both were injured and taken to the unknown hospital.
+Victim got died during treatment.",tertiary,0,1,Rural_No,2019-05-25
+Control,MH,9558,Farm Tractor,21.26623,77.34938,No,Others,25/05/2019,68400,Rural,NA,tertiary,1,0,Rural_No,2019-05-25
+Case,MH,9563,Car,20.360707,78.00602,No,Others,04/05/2019,61200,Rural,"Victim was travlling in car with his friend and car overturn.
+Victim was injured and taken to the Truma Care gpur.
+He got died during treatment.",primary,0,1,Rural_No,2019-05-04
+Control,MH,9563,Truck,20.360707,78.00602,No,Others,04/05/2019,61200,Rural,NA,primary,0,0,Rural_No,2019-05-04
+Case,MH,9573,Bus,21.31377,77.94697,No,State Highway,15/06/2019,36000,Rural,"Victim was travlling in bus and bus got rolled over.
+Victim was injured and died on the spot while bus passangers were injured.",trunk,0,1,Rural_No,2019-06-15
+Control,MH,9573,Truck,21.31377,77.94697,No,State Highway,15/06/2019,36000,Rural,NA,trunk,0,0,Rural_No,2019-06-15
+Case,MH,9785,Car,19.95899,73.615201,Yes,National Highway,25/06/2019,18000,Rural,"Victim was travlling in car with his friend and car got rolled over.
+Victim was injured and died on the spot.
+While his friend was injured.",trunk,0,1,Rural_Yes,2019-06-25
+Control,MH,9785,Car,19.95899,73.615201,Yes,National Highway,25/06/2019,18000,Rural,NA,trunk,0,0,Rural_Yes,2019-06-25
+Case,MH,9882,Farm Tractor,17.915506,76.397763,No,Others,25/05/2019,16200,Rural,"Victim was driving tractor and tractor got rolled over.
+Victim was injured and died on the spot.",tertiary,1,1,Rural_No,2019-05-25
+Control,MH,9882,Car,17.915506,76.397763,No,Others,25/05/2019,16200,Rural,NA,tertiary,0,0,Rural_No,2019-05-25
+Case,MH,9886,Farm Tractor,18.480695,75.758791,No,Others,19/06/2019,14400,Rural,"Victim was driving tractor and tractor got rolled over.
+Victim was injured and taken to the gov hospital washi then shifted to the gov hospital osmabad.
+During treatment he got died.",primary,1,1,Rural_No,2019-06-19
+Control,MH,9886,Car,18.480695,75.758791,No,Others,19/06/2019,14400,Rural,NA,primary,0,0,Rural_No,2019-06-19
+Case,MH,9952,Car,17.204824,74.371683,No,Others,27/05/2019,2700,Rural,"Victim was travlling in car with 2 memebres and car got rolled over alll were injured and taken to the kursh hospital karad.
+Docter cheked victim amd declred dead.",secondary,0,1,Rural_No,2019-05-27
+Control,MH,9952,Car,17.204824,74.371683,No,Others,27/05/2019,2700,Rural,NA,secondary,0,0,Rural_No,2019-05-27
+Case,MH,9978,Car,16.861708,74.846762,No,State Highway,22/06/2019,25200,Rural,"Victim was travlling in car and car got rolled over.
+Victim was injured and died on the spot.",secondary,0,1,Rural_No,2019-06-22
+Control,MH,9978,Car,16.861708,74.846762,No,State Highway,22/06/2019,25200,Rural,NA,secondary,0,0,Rural_No,2019-06-22
+Case,MH,9989,Mini-Truck,16.980859,73.3469192,No,State Highway,30/04/2019,59400,Rural,"Victim was travlling in mini truck with 2 memebers and mini truck got rolled over.
+Victim was injured and taken to the Dr gavekar Hospital kankavli.
+During treatment victim got died.",primary,0,1,Rural_No,2019-04-30
+Control,MH,9989,Car,16.980859,73.3469192,No,State Highway,30/04/2019,59400,Rural,NA,primary,0,0,Rural_No,2019-04-30
+Case,MH,10002,Bus,18.83677,73.2453054,Yes,Expressway,13/06/2019,54900,Rural,"Victim were travlling in bus and bus got rolled over.
+Bboth were injured and died on the spot while 9  passanger were injured and taken to the MGM Hospital Kamothe.
+Driver was no injured.",motorway,0,1,Rural_Yes,2019-06-13
+Control,MH,10002,Car,18.83677,73.2453054,Yes,Expressway,13/06/2019,54900,Rural,NA,motorway,0,0,Rural_Yes,2019-06-13
+Case,MH,10150,Farm Tractor,20.632973,75.867314,No,Others,14/06/2019,9000,Rural,"Victim was travlling in tractor and tractor got rolled over.
+He was injured and taken to the gov hospital ajintha.
+Docter cheked him and declred dead.",primary,1,1,Rural_No,2019-06-14
+Control,MH,10150,Car,20.632973,75.867314,No,Others,14/06/2019,9000,Rural,NA,primary,0,0,Rural_No,2019-06-14
+Case,MH,10161,Mini-Truck,19.673537,75.611996,Yes,National Highway,20/04/2019,72000,Rural,"Victim was travlling minintruck and mini truck got rolled over.
+Victim was injured and taken to the Bajaj hospital aurangabad the shifted to the Kamalyan hospital aurangabad then shifted to the kandarpahael hospital sidako.
+During treatment he got died.",trunk,0,1,Rural_Yes,2019-04-20
+Control,MH,10161,Car,19.673537,75.611996,Yes,National Highway,20/04/2019,72000,Rural,NA,trunk,0,0,Rural_Yes,2019-04-20
