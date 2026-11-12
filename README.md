@@ -15,7 +15,7 @@ Nicole Reed<sup>1</sup>, Rahul Goel<sup>2</sup>, Adarsh Kumar<sup>3</sup>, Geeta
 
 ## Contents
 
-- `tractor_sample_data.CSV`: one row per case or control entry, with the variables relevent for analysis listed below.
+- `tractor_sample_data.CSV`: one row per case or control entry, with the variables relevent for analysis listed below. This is a random sample of crashes that met the case inclusion critera. The full crash database is available from https://sites.google.com/view/roadcrashesindia/home
 - `CaseControlTractorStudy.R`: R script that reproduces the analyses and results reported in the paper using the CSV file above.
 
 ## Data dictionary
